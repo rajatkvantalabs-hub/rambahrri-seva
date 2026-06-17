@@ -1,0 +1,13 @@
+NGO website 
+
+rambhari seva sansthan = domain name and ngo name 
+
+gow(cow) seva sanstha, gurukul traditional Indian education institute, disaster management = these are the main topic  for ngo.
+
+create its own gmail for working, and select its UI design according to NGO topic.  
+
+build space for blogs post and add dynamic display (show lastest blog and post first and older ones later), search function to search blog my month, topic, display details, contact us page, home page, about us (in about us different tabs to display work done by ngo, members)
+
+
+gmail = rambarisevasansthan@gmail.com
+password = RamBariSeva#321
